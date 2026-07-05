@@ -1,0 +1,182 @@
+[
+    {
+        "glossId": "hello",
+        "englishPhrase": "Hello",
+        "variants": ["hi", "hey"]
+    },
+    {
+        "glossId": "thank_you",
+        "englishPhrase": "Thank you",
+        "variants": ["thanks", "appreciate it"]
+    },
+    {
+        "glossId": "where_bathroom",
+        "englishPhrase": "Where is the bathroom?",
+        "variants": ["bathroom", "where is the restroom", "washroom"]
+    },
+    {
+        "glossId": "how_much",
+        "englishPhrase": "How much does this cost?",
+        "variants": ["how much", "cost", "price"]
+    },
+    {
+        "glossId": "dont_understand",
+        "englishPhrase": "I don't understand.",
+        "variants": ["what", "not clear", "confused"]
+    },
+    {
+        "glossId": "repeat_please",
+        "englishPhrase": "Can you repeat that?",
+        "variants": ["repeat", "say again", "once more"]
+    },
+    {
+        "glossId": "nice_to_meet",
+        "englishPhrase": "Nice to meet you.",
+        "variants": ["good to meet you"]
+    },
+    {
+        "glossId": "yes",
+        "englishPhrase": "Yes.",
+        "variants": ["yeah", "yep", "sure"]
+    },
+    {
+        "glossId": "no",
+        "englishPhrase": "No.",
+        "variants": ["nah", "nope", "negative"]
+    },
+    {
+        "glossId": "please",
+        "englishPhrase": "Please.",
+        "variants": ["kindly"]
+    },
+    {
+        "glossId": "sorry",
+        "englishPhrase": "I'm sorry.",
+        "variants": ["sorry", "apologies", "forgive me"]
+    },
+    {
+        "glossId": "help",
+        "englishPhrase": "Can you help me?",
+        "variants": ["help", "need help", "assist"]
+    },
+    {
+        "glossId": "doctor",
+        "englishPhrase": "I need to see a doctor.",
+        "variants": ["doctor", "physician", "medical"]
+    },
+    {
+        "glossId": "pain",
+        "englishPhrase": "I am in pain.",
+        "variants": ["pain", "hurt", "aching"]
+    },
+    {
+        "glossId": "water",
+        "englishPhrase": "I would like some water.",
+        "variants": ["water", "drink", "thirsty"]
+    },
+    {
+        "glossId": "food",
+        "englishPhrase": "I want some food.",
+        "variants": ["food", "eat", "hungry"]
+    },
+    {
+        "glossId": "time",
+        "englishPhrase": "What time is it?",
+        "variants": ["time", "clock", "when"]
+    },
+    {
+        "glossId": "today",
+        "englishPhrase": "Today.",
+        "variants": ["now", "present"]
+    },
+    {
+        "glossId": "tomorrow",
+        "englishPhrase": "Tomorrow.",
+        "variants": ["next day"]
+    },
+    {
+        "glossId": "name",
+        "englishPhrase": "What is your name?",
+        "variants": ["name", "who"]
+    },
+    {
+        "glossId": "where",
+        "englishPhrase": "Where is it?",
+        "variants": ["where", "location"]
+    },
+    {
+        "glossId": "hospital",
+        "englishPhrase": "Where is the hospital?",
+        "variants": ["hospital", "clinic", "emergency"]
+    },
+    {
+        "glossId": "police",
+        "englishPhrase": "Call the police.",
+        "variants": ["police", "cops", "emergency"]
+    },
+    {
+        "glossId": "good",
+        "englishPhrase": "That is good.",
+        "variants": ["good", "great", "fine"]
+    },
+    {
+        "glossId": "bad",
+        "englishPhrase": "That is bad.",
+        "variants": ["bad", "terrible", "awful"]
+    },
+    {
+        "glossId": "how_are_you",
+        "englishPhrase": "How are you?",
+        "variants": ["how are you", "what's up", "doing well"]
+    },
+    {
+        "glossId": "fine",
+        "englishPhrase": "I am fine.",
+        "variants": ["fine", "okay", "good"]
+    },
+    {
+        "glossId": "family",
+        "englishPhrase": "My family.",
+        "variants": ["family", "relatives"]
+    },
+    {
+        "glossId": "work",
+        "englishPhrase": "I am going to work.",
+        "variants": ["work", "job", "office"]
+    },
+    {
+        "glossId": "home",
+        "englishPhrase": "I want to go home.",
+        "variants": ["home", "house"]
+    },
+    {
+        "glossId": "learn",
+        "englishPhrase": "I am learning.",
+        "variants": ["learn", "study", "student"]
+    },
+    {
+        "glossId": "friend",
+        "englishPhrase": "My friend.",
+        "variants": ["friend", "buddy", "pal"]
+    },
+    {
+        "glossId": "love",
+        "englishPhrase": "I love it.",
+        "variants": ["love", "adore", "like a lot"]
+    },
+    {
+        "glossId": "happy",
+        "englishPhrase": "I am happy.",
+        "variants": ["happy", "glad", "joy"]
+    },
+    {
+        "glossId": "sad",
+        "englishPhrase": "I am sad.",
+        "variants": ["sad", "unhappy", "upset"]
+    },
+    {
+        "glossId": "angry",
+        "englishPhrase": "I am angry.",
+        "variants": ["angry", "mad", "furious"]
+    }
+]
